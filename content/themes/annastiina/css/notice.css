@@ -1,7 +1,7 @@
 /* Notice bar above the header. Markup and closing: template-parts/notice.php */
 .notice { position: relative; z-index: 10; display: flex; height: 40px; background: linear-gradient(90deg, #20ffa7, #8fd9ff); color: #060d21; font-family: 'Alliance No. 1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1; white-space: nowrap; }
 .notice[hidden] { display: none; }
-.notice a { transition: none; flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 44px; color: inherit; text-decoration: none; }
+.notice a { animation: none !important; transition: none; flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 44px; color: inherit !important; text-decoration: none; }
 .notice b { font-weight: 800; }
 .notice .go { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .notice a:hover .go { text-decoration-thickness: 3px; }
