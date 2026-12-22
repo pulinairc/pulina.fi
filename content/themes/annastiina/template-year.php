@@ -54,11 +54,11 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#a78bfa" data-s="8" aria-label="5/38">
       <div class="v-art"><div class="clock"><svg viewBox="0 0 100 100" aria-hidden="true"></svg><span class="fig" style="--s:25">21</span></div></div>
-      <h2 class="up">Kello 21 pulistiin vilkkaimmin</h2><p class="t up" style="--i:2">Klo <b>21–22</b> kirjoitettiin <b>36019</b> riviä, keskimäärin <b>101</b> illassa. Hiljaisin tunti alkaa viideltä aamulla.</p>
+      <h2 class="up">Vilkkaimmin pulistiin klo 21</h2><p class="t up" style="--i:2">Klo <b>21–22</b> kirjoitettiin <b>36019</b> riviä, keskimäärin <b>101</b> illassa. Hiljaisinta oli klo <b>5–6</b>.</p>
     </section>
     <section class="v-slide" data-c="#3bf0e4" data-s="8" aria-label="6/38">
       <div class="v-art"><ul class="top"><li><p><b>mustikkasoppa</b><span>52631</span></p><i style="width:100.0%;--i:0"></i></li><li><p><b>samiy</b><span>34911</span></p><i style="width:66.3%;--i:1"></i></li><li><p><b>snowfake</b><span>28606</span></p><i style="width:54.4%;--i:2"></i></li><li><p><b>kuolematon</b><span>21236</span></p><i style="width:40.3%;--i:3"></i></li><li><p><b>Scaha</b><span>19341</span></p><i style="width:36.7%;--i:4"></i></li></ul></div>
-      <h2 class="up">Rivejä kirjoitettiin ahkerasti</h2><p class="t up" style="--i:2">Nämä <b>5</b> kirjoittivat eniten. kummitus kirjoitti <b>32511</b> riviä, mutta botteja ei lasketa mukaan.</p>
+      <h2 class="up">Rivejä kirjoitettiin ahkerasti</h2><p class="t up" style="--i:2">Nämä <b>5</b> kirjoittivat eniten. Botteja ei laskettu mukaan, vaikka kummitus kirjoitti <b>32511</b> riviä.</p>
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="8" aria-label="7/38">
       <div class="v-art"><div class="days" aria-hidden="true"></div></div>
@@ -78,15 +78,15 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="11" aria-label="11/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;Nillidan&gt;</b>kummitus: hei mun talo on tulessa mitä mä teen!!!</li><li class="up" style="--i:3"><b style="color:#fc0367">&lt;kummitus&gt;</b>Nillidan: Pistä se hammasharja lataukseen ja juokse ulos!</li><li class="up" style="--i:4"><b>&lt;Wotac&gt;</b>joo voit soittaa 112 mutta pistät silti harjan ensin lataukseen</li><li class="up" style="--i:5"><b>&lt;Nillidan&gt;</b>talo voi palaa mutta hampaathan prkl pestään</li></ul></div>
-      <h2 class="up">Kanavalla annettiin paloturvallisuusohjeita</h2><p class="t up" style="--i:2">Nillidan valmistautui matkalle <b>30.9</b>.</p>
+      <h2 class="up">Kanavalla annettiin paloturvallisuusohjeita</h2><p class="t up" style="--i:2">Nillidan valmistautui matkaan <b>30.9</b>.</p>
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="8" aria-label="12/38">
       <div class="v-art"><ul class="top"><li><p><b>Kietu</b><span>1421</span></p><i style="width:100.0%;--i:0"></i></li><li><p><b>snowfake</b><span>1209</span></p><i style="width:85.1%;--i:1"></i></li><li><p><b>Scaha</b><span>560</span></p><i style="width:39.4%;--i:2"></i></li><li><p><b>AnReal</b><span>450</span></p><i style="width:31.7%;--i:3"></i></li><li><p><b>rolle</b><span>436</span></p><i style="width:30.7%;--i:4"></i></li></ul></div>
-      <h2 class="up">Linkkejä jaettiin</h2><p class="t up" style="--i:2">Niitä tuli <b>6671</b>, joista <b>1352</b> vei YouTubeen. Nämä <b>5</b> jakoivat eniten.</p>
+      <h2 class="up">Linkkejä jaettiin</h2><p class="t up" style="--i:2">Kanavalle tuli <b>6671</b> linkkiä, joista <b>1352</b> vei YouTubeen. Nämä <b>5</b> jakoivat eniten.</p>
     </section>
     <section class="v-slide" data-c="#ff8fc7" data-s="8" aria-label="13/38">
       <div class="v-art"><ul class="top"><li><p><b>snowfake</b><span>405</span></p><i style="width:100.0%;--i:0"></i></li><li><p><b>Kietu</b><span>228</span></p><i style="width:56.3%;--i:1"></i></li><li><p><b>Scaha</b><span>220</span></p><i style="width:54.3%;--i:2"></i></li><li><p><b>rolle</b><span>152</span></p><i style="width:37.5%;--i:3"></i></li><li><p><b>Wotac</b><span>99</span></p><i style="width:24.4%;--i:4"></i></li></ul></div>
-      <h2 class="up">Kuvia jaettiin</h2><p class="t up" style="--i:2">Niitä tuli <b>1592</b>. Nämä <b>5</b> jakoivat eniten.</p>
+      <h2 class="up">Kuvia jaettiin</h2><p class="t up" style="--i:2">Kanavalle tuli <b>1592</b> kuvaa. Nämä <b>5</b> jakoivat eniten.</p>
     </section>
     <section class="v-slide" data-c="#8fd9ff" data-s="12" aria-label="14/38">
       <div class="v-art"><span class="fig" style="--s:40">25 m</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;snowfake&gt;</b>unohdin liiteriin sähköjohdon kii ja lähin kauppaan</li><li class="up" style="--i:3"><b>&lt;snowfake&gt;</b>ihmettelin et mitä piruu tossa vähän matkan päässä oleva kuituasentaja ny huitoo nii saakelisti, et juu moroo morooo vaa sulleki</li><li class="up" style="--i:4"><b>&lt;snowfake&gt;</b>sit kuitenki pysähdyin ni jaa 25m sähköjohto laahaa auton perästä :D</li><li class="up" style="--i:5"><b>&lt;mustikkasoppa&gt;</b>Autosta tuli iso hiiri</li></ul></div>
@@ -114,7 +114,7 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#ff8fc7" data-s="10" aria-label="20/38">
       <div class="v-art"><span class="fig" style="--s:40">8</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;mustikkasoppa&gt;</b>jessus sentään</li><li class="up" style="--i:3"><b>-!-</b>pulisija22 was kicked from #pulina by rolle [Painu sinäkin vittuun]</li><li class="up" style="--i:4"><b>&lt;mustikkasoppa&gt;</b>!rj</li><li class="up" style="--i:5"><b style="color:#fc0367">&lt;kummitus&gt;</b>eilen soittivat</li><li class="up" style="--i:6"><b>&lt;mustikkasoppa&gt;</b>oisko Smallville ja päivällinen :3</li></ul></div>
-      <h2 class="up">Häiriköt potkittiin ulos 8 minuutissa</h2><p class="t up" style="--i:2">Ensimmäinen lensi <b>3.5.</b> klo <b>16.16</b> ja kahdeksas klo <b>16.24</b>.</p>
+      <h2 class="up">Häiriköt potkittiin ulos 8 minuutissa</h2><p class="t up" style="--i:2">Ensimmäinen lensi <b>3.5.</b> klo <b>16.16</b> ja viimeinen klo <b>16.24</b>.</p>
     </section>
     <section class="v-slide" data-c="#ffc857" data-s="11" aria-label="21/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;snowfake&gt;</b>sit koitin vähä eri paikkaa et oisko täällä, hei joku murisee</li><li class="up" style="--i:3"><b>&lt;snowfake&gt;</b>ni perskeles kävi kurkkuun kii ja tappo mut :D</li><li class="up" style="--i:4"><b>&lt;snowfake&gt;</b>reilu peli, olin toki tulossa ampuu sen</li><li class="up" style="--i:5"><b>&lt;snowfake&gt;</b>2-0 pantterille</li></ul><ul class="chat"><li class="up" style="--i:2"><b>&lt;snowfake&gt;</b>ei perse, jorma jäi junan alle</li><li class="up" style="--i:3"><b>&lt;Scaha&gt;</b>hyvä ettei perse</li></ul></div>
@@ -134,7 +134,7 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#3bf0e4" data-s="9" aria-label="25/38">
       <div class="v-art"><ul class="quotes"><li class="up" style="--i:1">Ah, nyt vihdoin on pulinassa pulinaa<span>Trumppo 12.7.</span></li><li class="up" style="--i:2">vieläks tääl on aktiivisuutta ollu joskus 2014 viimeks<span>bryean 9.2.</span></li><li class="up" style="--i:3">niin surkea tuo webchatin käyttis<span>john1 1.2.</span></li><li class="up" style="--i:4">part #pulina<span>lechal 14.5.</span></li><li class="up" style="--i:5">voi juku<span>pilkku|2 25.9.</span></li></ul></div>
-      <h2 class="up">Yhden rivin jälkeen hiljennyttiin</h2><p class="t up" style="--i:2"><b>74</b> nimimerkkiä kirjoitti koko vuonna vain yhden rivin. Tässä <b>5</b> niistä.</p>
+      <h2 class="up">Yhden rivin jälkeen hiljennyttiin</h2><p class="t up" style="--i:2"><b>74</b> nimimerkkiä kirjoitti koko vuoden aikana vain yhden rivin. Tässä <b>5</b> niistä.</p>
     </section>
     <section class="v-slide" data-c="#ff8fc7" data-s="7" aria-label="26/38">
       <div class="v-art"><span class="fig" style="--s:35">vai&#10;niin</span></div>
@@ -158,11 +158,11 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#8fd9ff" data-s="10" aria-label="31/38">
       <div class="v-art"><ul class="awards"><li><p><span>Yökyöpeli</span><b>snowfake</b><span>riviä klo 1–5</span></p><span class="fig" style="--s:13">2029</span></li><li><p><span>Aamuvirkku</span><b>mustikkasoppa</b><span>riviä klo 5–8</span></p><span class="fig" style="--s:13">1165</span></li><li><p><span>Päivän avaaja</span><b>AnReal</b><span>aamuna ensimmäisenä</span></p><span class="fig" style="--s:13">115</span></li><li><p><span>Viimeinen sana</span><b>samiy</b><span>iltana viimeisenä</span></p><span class="fig" style="--s:13">53</span></li><li><p><span>Kahvinkeittäjä</span><b>BuddhaD</b><span>kertaa !kahvi</span></p><span class="fig" style="--s:13">204</span></li></ul></div>
-      <h2 class="up">Valvomisesta palkittiin</h2>
+      <h2 class="up">Valvojat ja aamuvirkut palkittiin</h2>
     </section>
     <section class="v-slide" data-c="#3bf0e4" data-s="10" aria-label="32/38">
       <div class="v-art"><ul class="awards"><li><p><span>Hymyilijä</span><b>t0iska</b><span>riveistä sisälsi :D</span></p><span class="fig" style="--s:13">33 %</span></li><li><p><span>Kyselijä</span><b>golffi</b><span>riveistä kysymyksiä</span></p><span class="fig" style="--s:13">16 %</span></li><li><p><span>Kolme pistettä</span><b>Nashua</b><span>riveistä</span></p><span class="fig" style="--s:13">33 %</span></li><li><p><span>Logien arpoja</span><b>samiy</b><span>kertaa !rj</span></p><span class="fig" style="--s:13">2290</span></li><li><p><span>Sydämet</span><b>kuolematon</b><span>riviä &lt;3</span></p><span class="fig" style="--s:13">381</span></li></ul></div>
-      <h2 class="up">Kirjoitustyylistä palkittiin</h2>
+      <h2 class="up">Omaleimaisimmat kirjoittajat palkittiin</h2>
     </section>
     <section class="v-slide" data-c="#a78bfa" data-s="12" aria-label="33/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;snowfake&gt;</b>ku kysyt että moi missä on vessa, ni vastaus "no, onko vessaa olemassa, hah, oletko miettinyt oletko sinäkin vain eeppisen tyhjyyden vessan ilmentymä"</li><li class="up" style="--i:3"><b>&lt;snowfake&gt;</b>"eiku oikeesti kusihätä missä se vessa on?" "ei vaan kusihätä on mielen tila"</li><li class="up" style="--i:4"><b>&lt;samiy&gt;</b>joo-o</li></ul></div>
@@ -174,14 +174,14 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#20ffa7" data-s="8" aria-label="35/38">
       <div class="v-art"><ul class="counts"><li><b>:D</b><span class="fig" style="--s:14.5">22008</span></li><li><b>kahvi</b><span class="fig" style="--s:14.5">2433</span></li><li><b>huomenta</b><span class="fig" style="--s:14.5">1866</span></li><li><b>marsu</b><span class="fig" style="--s:14.5">1430</span></li></ul></div>
-      <h2 class="up">Näitä sanoja toisteltiin</h2><p class="t up" style="--i:2">Ihmisten kirjoittamista riveistä noin joka kolmastoista sisälsi hymiön :D.</p>
+      <h2 class="up">Näitä sanoja toisteltiin</h2><p class="t up" style="--i:2">Hymiö :D oli noin joka <b>13.</b> rivillä, kun botteja ei lasketa.</p>
     </section>
     <section class="v-slide" data-c="#fc0367" data-s="13" aria-label="36/38">
       <div class="v-art"><svg class="ghost up" viewBox="0 0 56 60" aria-hidden="true"><defs><pattern id="v-bars" width="56" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h56v3.75H0z" fill="#fc0367"/></pattern></defs><path fill="url(#v-bars)" d="M0 60V28a28 28 0 0 1 56 0v32l-9.3-8-9.4 8-9.3-8-9.3 8-9.4-8z"/><path fill="#fff" d="M12 20h11v15H12zM33 20h11v15H33z"/><path fill="#015adc" d="M17 25h6v7h-6zM38 25h6v7h-6z"/></svg><p class="tale up" style="--i:3">”Veikkaan, että se on joku robotti, joka huutaa tyhjille seinille jotain geneeristä sääpäivitystä. Tai sit mustikkasoppa toteaa viimeisenä: ’oho, kauramaito loppui’ ja sammuttaa valot mennessään. XD”</p></div>
-      <h2 class="up">Pulinan viimeinen viesti ennustettiin</h2><p class="t up" style="--i:2">BuddhaD kysyi sitä kummitukselta <b>21.1</b>. Botille puhuttiin vuoden aikana <b>10634</b> kertaa.</p>
+      <h2 class="up">Pulinan viimeinen viesti ennustettiin</h2><p class="t up" style="--i:2">BuddhaD pyysi ennustuksen kummitukselta <b>21.1</b>. Botille puhuttiin vuoden aikana <b>10634</b> kertaa.</p>
     </section>
     <section class="v-slide" data-c="#3bf0e4" data-s="11" aria-label="37/38">
-      <div class="v-art"><ul class="news"><li><span class="fig" style="--s:17">12.11.</span><p class="up" style="--i:2">Pulina-appin testaus alkoi</p></li><li><span class="fig" style="--s:17">13.11.</span><p class="up" style="--i:3">Järjestyksenvalvojabotti Portsari luotiin ja se liittyi kanavalle</p></li><li><span class="fig" style="--s:17">15.11.</span><p class="up" style="--i:4">Kanavan historiikki julkaistiin</p></li></ul><ul class="chat"><li class="up" style="--i:2"><b style="color:#fc0367">&lt;kummitus&gt;</b>Portsarilla on niin huono huumorintaju, ettei se edes huomaisi jos alkaisin sille aukomaan päätäni.</li></ul></div>
+      <div class="v-art"><ul class="news"><li><span class="fig" style="--s:17">12.11.</span><p class="up" style="--i:2">Pulina-sovelluksen testaus alkoi</p></li><li><span class="fig" style="--s:17">13.11.</span><p class="up" style="--i:3">Järjestyksenvalvojabotti Portsari luotiin, ja se liittyi kanavalle</p></li><li><span class="fig" style="--s:17">15.11.</span><p class="up" style="--i:4">Kanavan historiikki julkaistiin</p></li></ul><ul class="chat"><li class="up" style="--i:2"><b style="color:#fc0367">&lt;kummitus&gt;</b>Portsarilla on niin huono huumorintaju, ettei se edes huomaisi jos alkaisin sille aukomaan päätäni.</li></ul></div>
       <h2 class="up">Marraskuussa rakennettiin uutta</h2>
     </section>
     <section class="v-slide" data-c="#20ffa7" data-s="8" aria-label="38/38">
