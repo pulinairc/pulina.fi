@@ -40,7 +40,7 @@ html, body { height: 100%; margin: 0; background: #060d21; }
 .v-head .v-logo svg { width: 116px; height: 15px; }
 .v-head button, .v-head .v-x { width: 44px; height: 44px; display: grid; place-items: center; color: inherit; }
 .v-head svg { width: 20px; height: 20px; }
-.v-menu { position: absolute; top: 48px; right: 44px; width: 240px; padding: 6px; border-radius: 8px; background: #1a2440; box-shadow: 0 12px 32px rgba(0, 0, 0, .5); }
+.v-menu { position: absolute; top: 48px; right: 44px; width: 180px; padding: 6px; border-radius: 8px; background: #1a2440; box-shadow: 0 12px 32px rgba(0, 0, 0, .5); }
 .v-menu[hidden] { display: none; }
 .v-head .v-menu button { display: block; width: 100%; height: auto; min-height: 46px; padding: 0 14px; border-radius: 4px; text-align: left; font-size: 16px; }
 .v-head .v-menu button:hover { background: rgba(255, 255, 255, .1); }

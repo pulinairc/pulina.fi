@@ -144,19 +144,15 @@
   }
   menuBtn.addEventListener('click', () => setMenu(menu.hidden));
 
-  // The phone's own share sheet, elsewhere the text goes to the clipboard
-  async function shareLink(btn, data, text) {
+  async function copyLink(btn, url, text = url) {
     btn.dataset.label ??= btn.textContent;
-    if (navigator.share && onPhone) {
-      try { await navigator.share(data); setMenu(false); return; } catch (err) { if (err.name === 'AbortError') { return; } }
-    }
     try {
       await navigator.clipboard.writeText(text);
       btn.textContent = 'Linkki kopioitu';
     } catch {
-      btn.textContent = data.url.replace('https://www.', '');
+      btn.textContent = url.replace('https://www.', '');
     }
-    setTimeout(() => { btn.textContent = btn.dataset.label; setMenu(false); }, 2500);
+    setTimeout(() => { btn.textContent = btn.dataset.label; setMenu(false); }, 1500);
   }
   async function shareImage() {
     if (navigator.canShare && onPhone) {
@@ -170,8 +166,14 @@
   }
   picBtn.textContent = onPhone ? 'Jaa kuvana' : 'Lataa kuvana';
   picBtn.addEventListener('click', async () => { await shareImage(); setMenu(false); });
-  $('.v-link').addEventListener('click', e => shareLink(e.currentTarget, { title: titleOf(at), url: urlOf(at) }, urlOf(at)));
-  $('.v-share').addEventListener('click', e => shareLink(e.currentTarget, { title: STORY, url: URL_BASE }, `${STORY}: ${URL_BASE}`));
+  $('.v-link').addEventListener('click', e => copyLink(e.currentTarget, urlOf(at)));
+  // The last slide's button: the phone's own share sheet, elsewhere a line ready to paste on a channel
+  $('.v-share').addEventListener('click', async ({ currentTarget }) => {
+    if (navigator.share && onPhone) {
+      try { await navigator.share({ title: STORY, url: URL_BASE }); return; } catch (err) { if (err.name === 'AbortError') { return; } }
+    }
+    copyLink(currentTarget, URL_BASE, `${STORY}: ${URL_BASE}`);
+  });
 
   const [, start = 1] = location.pathname.match(/\/(\d+)\/?$/) || [];
   show(start - 1);
