@@ -3,6 +3,8 @@
 * Add #pulina channel history page
 * Fix empty space in the live chat box
 * Add app download buttons to the guide pages
+* Add Pulinan vuosi 2026 story page
+* Add notice bar for the year in review
 
 ### 1.1.0: 2026-11-13
 

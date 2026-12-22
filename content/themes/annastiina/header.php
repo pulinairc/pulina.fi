@@ -26,19 +26,12 @@ namespace Air_Light;
 
   <?php wp_head(); ?>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-B3DDG898YX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-B3DDG898YX');
-</script>
+<?php get_template_part( 'template-parts/analytics' ); ?>
 </head>
 
 <body <?php body_class( 'no-js' ); ?>>
   <?php wp_body_open(); ?>
+  <?php get_template_part( 'template-parts/notice' ); ?>
 
   <!-- NB! Accessibility: Add/remove has-visible-label class for button if you want to enable/disable visible "Show menu/Hide menu" label for seeing users -->
   <button aria-controls="nav" id="nav-toggle" class="nav-toggle hamburger" type="button" aria-label="<?php echo esc_html( get_default_localization( 'Open main menu' ) ); ?>">

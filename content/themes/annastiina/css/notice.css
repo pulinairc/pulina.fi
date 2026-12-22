@@ -1,0 +1,14 @@
+/* Notice bar above the header. Markup and closing: template-parts/notice.php */
+.notice { position: relative; display: flex; height: 40px; background: linear-gradient(90deg, #20ffa7, #8fd9ff); color: #060d21; font-family: 'Alliance No. 1', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1; white-space: nowrap; }
+.notice[hidden] { display: none; }
+.notice a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 44px; color: inherit; text-decoration: none; }
+.notice b { font-weight: 800; }
+.notice .go { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.notice a:hover .go { text-decoration-thickness: 3px; }
+.notice .ring { flex: none; width: 24px; height: 24px; }
+.notice button { position: absolute; right: 0; top: 0; width: 44px; height: 40px; display: grid; place-items: center; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.notice button svg { width: .73em; height: .73em; translate: 0 .5px; }
+.notice :focus-visible { outline: 2px solid #060d21; outline-offset: -4px; }
+@media (max-width: 619px) { .notice a { justify-content: start; padding-left: 16px; } .notice .wide { display: none; } }
+@media (max-width: 359px) { .notice .ring { display: none; } }
+.notice:not([hidden]) ~ .nav-toggle { top: calc(3rem + 40px); }

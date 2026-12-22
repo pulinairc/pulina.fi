@@ -11,6 +11,15 @@
 
 namespace Air_Light;
 
+const YEAR_NOTICE_ENDS = '2027-01-07T00:00:00+02:00';
+
+/**
+ * Is the year in review notice bar still shown
+ */
+function is_year_notice_on() {
+  return time() < strtotime( YEAR_NOTICE_ENDS );
+}
+
 /**
  * Move jQuery to footer
  */
@@ -26,6 +35,13 @@ function move_jquery_into_footer( $wp_scripts ) {
  * Enqueue scripts and styles.
  */
 function enqueue_theme_scripts() {
+  // Year in review, a full-screen page of its own without the theme styles
+  if ( is_page_template( 'template-year.php' ) ) {
+    wp_enqueue_style( 'vuosi', get_theme_file_uri( 'css/vuosi.css' ), array(), filemtime( get_theme_file_path( 'css/vuosi.css' ) ) );
+    wp_enqueue_script( 'vuosi', get_theme_file_uri( 'js/vuosi.js' ), array(), filemtime( get_theme_file_path( 'js/vuosi.js' ) ), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+    return;
+  }
+
   if ( 'development' === getenv( 'WP_ENV' ) ) {
     $annastiina_template = 'global';
   } else {
@@ -34,6 +50,10 @@ function enqueue_theme_scripts() {
 
   // Styles.
   wp_enqueue_style( 'styles', get_theme_file_uri( "css/{$annastiina_template}.css" ), array(), filemtime( get_theme_file_path( "css/{$annastiina_template}.css" ) ) );
+
+  if ( is_year_notice_on() ) {
+    wp_enqueue_style( 'notice', get_theme_file_uri( 'css/notice.css' ), array( 'styles' ), filemtime( get_theme_file_path( 'css/notice.css' ) ) );
+  }
 
   // Scripts.
   wp_enqueue_script( 'jquery-core' );
