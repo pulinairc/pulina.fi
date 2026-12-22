@@ -1,6 +1,7 @@
 /* Pulinan vuosi: story player, charts and share button. Numbers come from the channel logs 1.1.-22.12.2026 */
 (() => {
-  const SHARE = { title: 'Pulinan vuosi 2026', url: 'https://www.pulina.fi/vuosi-2026' };
+  const STORY = 'Pulinan vuosi 2026';
+  const URL_BASE = 'https://www.pulina.fi/vuosi-2026/';
   const HOLD_MS = 250;
   const SWIPE_PX = 45;
   const YEARS = [[2020, 621630], [2021, 568580], [2022, 399882], [2023, 371790], [2024, 255775], [2025, 189595], [2026, 319188]];
@@ -45,7 +46,13 @@
     const seg = segs[at];
     pac.style.translate = `${seg.offsetLeft + seg.offsetWidth * done}px`;
   }
+  // Each slide has its own address and title, the same ones inc/hooks/year.php gives to link previews
+  const urlOf = i => (i ? `${URL_BASE}${i + 1}/` : URL_BASE);
+  const titleOf = i => (i ? `${$('h2', slides[i]).textContent} - ${STORY}` : `${STORY} - Pulina`);
   function show(i) {
+    if (!menu.hidden) {
+      setMenu(false);
+    }
     at = Math.max(0, Math.min(slides.length - 1, i));
     done = 0;
     slides.forEach((s, n) => { s.classList.toggle('on', n === at); s.inert = n !== at; });
@@ -54,6 +61,10 @@
     forth.disabled = at === slides.length - 1;
     paint();
     new Image().src = image(at);
+    document.title = titleOf(at);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', urlOf(at));
+    // Safari throws after 100 address changes in 30 seconds
+    try { history.replaceState(null, '', urlOf(at)); } catch { /* the old address stays */ }
   }
   function setPaused(on) {
     paused = on;
@@ -77,7 +88,13 @@
   // Tap, hold and swipe
   let down = null; let swallow = false;
   const card = $('.v-card');
-  card.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; held = true; swallow = false; });
+  card.addEventListener('pointerdown', (e) => {
+    const closes = !menu.hidden && !e.target.closest('.v-menu, .v-save');
+    down = { x: e.clientX, y: e.clientY, t: performance.now(), closes }; held = true; swallow = false;
+    if (closes) {
+      setMenu(false);
+    }
+  });
   window.addEventListener('pointerup', (e) => {
     held = false;
     if (!down) {
@@ -86,8 +103,8 @@
     const dx = e.clientX - down.x;
     const long = performance.now() - down.t > HOLD_MS;
     const swipe = Math.abs(dx) > SWIPE_PX && Math.abs(dx) > Math.abs(e.clientY - down.y);
+    swallow = long || swipe || down.closes;
     down = null;
-    swallow = long || swipe;
     if (swipe) {
       show(at + (dx < 0 ? 1 : -1));
     }
@@ -101,54 +118,63 @@
   forth.addEventListener('click', () => show(at + 1));
   pauseBtn.addEventListener('click', () => setPaused(!paused));
   document.addEventListener('keydown', (e) => {
-    if (imgView.open) {
-      return;
-    }
     if (e.key === 'ArrowRight') { show(at + 1); }
     if (e.key === 'ArrowLeft') { show(at - 1); }
-    if (e.key === 'Escape') { $('.v-x').click(); }
+    if (e.key === 'Escape' && !menu.hidden) { setMenu(false); menuBtn.focus(); } else if (e.key === 'Escape') { $('.v-x').click(); }
     if (e.key === ' ' && !e.target.closest('button, a')) { e.preventDefault(); setPaused(!paused); }
   });
   window.addEventListener('resize', paint);
 
-  // Any slide as an image: share sheet on phones, download on computers, image view where both are blocked
-  const imgView = $('.v-img');
-  $('.v-save').addEventListener('click', async () => {
-    const name = file(at);
-    setPaused(true);
-    if (navigator.canShare && matchMedia('(pointer: coarse)').matches) {
+  // Share menu: the link of this slide or the slide as an image. The story waits while the menu is open
+  const menu = $('.v-menu');
+  const menuBtn = $('.v-save');
+  const picBtn = $('.v-pic');
+  const onPhone = matchMedia('(pointer: coarse)').matches;
+  let resume = false;
+  function setMenu(on) {
+    menu.hidden = !on;
+    menuBtn.setAttribute('aria-expanded', on);
+    if (on) {
+      resume = !paused;
+      setPaused(true);
+    } else if (resume) {
+      resume = false;
+      setPaused(false);
+    }
+  }
+  menuBtn.addEventListener('click', () => setMenu(menu.hidden));
+
+  // The phone's own share sheet, elsewhere the text goes to the clipboard
+  async function shareLink(btn, data, text) {
+    btn.dataset.label ??= btn.textContent;
+    if (navigator.share && onPhone) {
+      try { await navigator.share(data); setMenu(false); return; } catch (err) { if (err.name === 'AbortError') { return; } }
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      btn.textContent = 'Linkki kopioitu';
+    } catch {
+      btn.textContent = data.url.replace('https://www.', '');
+    }
+    setTimeout(() => { btn.textContent = btn.dataset.label; setMenu(false); }, 2500);
+  }
+  async function shareImage() {
+    if (navigator.canShare && onPhone) {
       try {
         const blob = await (await fetch(image(at))).blob();
-        await navigator.share({ files: [new File([blob], name, { type: 'image/jpeg' })] });
+        await navigator.share({ files: [new File([blob], file(at), { type: 'image/jpeg' })] });
         return;
       } catch (err) { if (err.name === 'AbortError') { return; } }
     }
-    if (window.top === window) {
-      Object.assign(document.createElement('a'), { href: image(at), download: name }).click();
-      return;
-    }
-    $('img', imgView).src = image(at);
-    imgView.showModal();
-  });
-  $('button', imgView).addEventListener('click', () => imgView.close());
+    Object.assign(document.createElement('a'), { href: image(at), download: file(at) }).click();
+  }
+  picBtn.textContent = onPhone ? 'Jaa kuvana' : 'Lataa kuvana';
+  picBtn.addEventListener('click', async () => { await shareImage(); setMenu(false); });
+  $('.v-link').addEventListener('click', e => shareLink(e.currentTarget, { title: titleOf(at), url: urlOf(at) }, urlOf(at)));
+  $('.v-share').addEventListener('click', e => shareLink(e.currentTarget, { title: STORY, url: URL_BASE }, `${STORY}: ${URL_BASE}`));
 
-  // Share: the phone's own share sheet, elsewhere a line ready to paste on a channel
-  const share = $('.v-share');
-  const label = share.textContent;
-  share.addEventListener('click', async () => {
-    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
-      try { await navigator.share(SHARE); return; } catch (err) { if (err.name === 'AbortError') { return; } }
-    }
-    try {
-      await navigator.clipboard.writeText(`${SHARE.title}: ${SHARE.url}`);
-      share.textContent = 'Linkki kopioitu';
-    } catch {
-      share.textContent = SHARE.url.replace('https://www.', '');
-    }
-    setTimeout(() => (share.textContent = label), 3000);
-  });
-
-  show(0);
+  const [, start = 1] = location.pathname.match(/\/(\d+)\/?$/) || [];
+  show(start - 1);
   setPaused(still);
   last = performance.now();
   requestAnimationFrame(tick);

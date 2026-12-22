@@ -41,6 +41,19 @@ add_action( 'enqueue_block_editor_assets', __NAMESPACE__ . '\register_block_edit
 add_action( 'after_setup_theme', __NAMESPACE__ . '\setup_editor_styles' );
 
 /**
+ * Year in review hooks
+ */
+require get_theme_file_path( 'inc/hooks/year.php' );
+foreach ( [ 'wpseo_title', 'wpseo_opengraph_title', 'wpseo_twitter_title' ] as $annastiina_hook ) {
+  add_filter( $annastiina_hook, __NAMESPACE__ . '\year_slide_title' );
+}
+foreach ( [ 'wpseo_metadesc', 'wpseo_opengraph_desc', 'wpseo_twitter_description' ] as $annastiina_hook ) {
+  add_filter( $annastiina_hook, __NAMESPACE__ . '\year_slide_description' );
+}
+add_filter( 'wpseo_opengraph_url', __NAMESPACE__ . '\year_slide_url' );
+add_filter( 'wpseo_canonical', __NAMESPACE__ . '\year_slide_url' );
+
+/**
  * Form related hooks
  */
 require get_theme_file_path( 'inc/hooks/forms.php' );

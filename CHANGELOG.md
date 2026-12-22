@@ -5,6 +5,7 @@
 * Add app download buttons to the guide pages
 * Add Pulinan vuosi 2026 story page
 * Add notice bar for the year in review
+* Add own link and title for each story slide
 
 ### 1.1.0: 2026-11-13
 
