@@ -62,7 +62,7 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="8" aria-label="7/38">
       <div class="v-art"><div class="days" aria-hidden="true"></div></div>
-      <h2 class="up">Paikalla oltiin joka päivä</h2><p class="t up" style="--i:2">Vuodesta on kulunut <b>356</b> päivää, ja mustikkasoppa on kirjoittanut kanavalle niistä jokaisena.</p>
+      <h2 class="up">Paikalla oltiin joka päivä</h2><p class="t up" style="--i:2">mustikkasoppa ei ole jättänyt yhtään päivää väliin.</p>
     </section>
     <section class="v-slide" data-c="#ff8fc7" data-s="9" aria-label="8/38">
       <div class="v-art"><span class="fig" style="--s:70">18</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;mustikkasoppa&gt;</b>pikainen puskahuutelu: Pulina täytti tänään 18 vuotta, eli täysi-ikä on saavutettu</li><li class="up" style="--i:3"><b>&lt;t0iska&gt;</b>onnea pulina!</li><li class="up" style="--i:4"><b>&lt;Nillidan&gt;</b>äkkiä kummitus känniin</li></ul></div>
@@ -78,7 +78,7 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="11" aria-label="11/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;Nillidan&gt;</b>kummitus: hei mun talo on tulessa mitä mä teen!!!</li><li class="up" style="--i:3"><b style="color:#fc0367">&lt;kummitus&gt;</b>Nillidan: Pistä se hammasharja lataukseen ja juokse ulos!</li><li class="up" style="--i:4"><b>&lt;Wotac&gt;</b>joo voit soittaa 112 mutta pistät silti harjan ensin lataukseen</li><li class="up" style="--i:5"><b>&lt;Nillidan&gt;</b>talo voi palaa mutta hampaathan prkl pestään</li></ul></div>
-      <h2 class="up">Kanavalla annettiin paloturvallisuusohjeita</h2><p class="t up" style="--i:2">Keskustelu käytiin <b>30.9.</b>, kun Nillidan pakkasi matkalle.</p>
+      <h2 class="up">Kanavalla annettiin paloturvallisuusohjeita</h2><p class="t up" style="--i:2">Nillidan valmistautui matkalle <b>30.9</b>.</p>
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="8" aria-label="12/38">
       <div class="v-art"><ul class="top"><li><p><b>Kietu</b><span>1421</span></p><i style="width:100.0%;--i:0"></i></li><li><p><b>snowfake</b><span>1209</span></p><i style="width:85.1%;--i:1"></i></li><li><p><b>Scaha</b><span>560</span></p><i style="width:39.4%;--i:2"></i></li><li><p><b>AnReal</b><span>450</span></p><i style="width:31.7%;--i:3"></i></li><li><p><b>rolle</b><span>436</span></p><i style="width:30.7%;--i:4"></i></li></ul></div>
@@ -94,11 +94,11 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#ffc857" data-s="10" aria-label="15/38">
       <div class="v-art"><span class="fig" style="--s:29.5">02:17</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;Bro&gt;</b>mikset syö niitä valmiit patonkeja heti sit</li><li class="up" style="--i:3"><b>&lt;snowfake&gt;</b>oikee haluu vängätä ni näyttää saavan taistelua aikaiseksi patongeistakin</li><li class="up" style="--i:4"><b>&lt;Scaha&gt;</b>hyvä lapset tapelkaa.. saatte tikkarit</li><li class="up" style="--i:5"><b>&lt;Portsari&gt;</b>Patongeista saa väitellä, mutta pidetään se leivissä eikä toisissa.</li></ul></div>
-      <h2 class="up">Vuoden riita käytiin patongeista</h2><p class="t up" style="--i:2">Bro lensi kanavalta <b>15.12</b>. minuuttia myöhemmin.</p>
+      <h2 class="up">Vuoden riita käytiin patongeista</h2><p class="t up" style="--i:2">Minuuttia myöhemmin Bro lensi kanavalta.</p>
     </section>
     <section class="v-slide" data-c="#a78bfa" data-s="10" aria-label="16/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;tarkkko&gt;</b>idlaa tai ole hiljaa saatana</li><li class="up" style="--i:3"><b>&lt;kuolematon&gt;</b>eiks oo vähä kanavan idea et tääl jutellaan</li><li class="up" style="--i:4"><b>&lt;Scaha&gt;</b>ei ole</li><li class="up" style="--i:5"><b>&lt;Scaha&gt;</b>mieti nyt vähän kanavan nimeäkin</li><li class="up" style="--i:6"><b>&lt;kuolematon&gt;</b>totta</li><li class="up" style="--i:7"><b>&lt;kuolematon&gt;</b>miten erehdyin</li><li class="up" style="--i:8"><b>&lt;Scaha&gt;</b>ei pulista turhia</li></ul></div>
-      <h2 class="up">Pulinaa käskettiin olemaan hiljaa</h2><p class="t up" style="--i:2">Keskustelu käytiin <b>2.4</b>. klo <b>00.01</b>. Kello <b>00.08</b> t0iska potkaisi hiljaisuuden ystävän ulos.</p>
+      <h2 class="up">Kanavalla vaadittiin hiljaisuutta</h2><p class="t up" style="--i:2">tarkkko potkittiin ulos <b>7</b> minuuttia myöhemmin ja hetken päästä uudestaan.</p>
     </section>
     <section class="v-slide" data-c="#fc0367" data-s="13" aria-label="17/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;Halkomahooli&gt;</b>kummitus: käyppäs herättämässä rolle ja lapset</li><li class="up" style="--i:3"><b style="color:#fc0367">&lt;kummitus&gt;</b>muista että lupasin olla kiltisti näin äitienpäivänä</li><li class="up" style="--i:4"><b>&lt;Halkomahooli&gt;</b>kummitus: se kiltteyslupaus koski vain äitejä. Rolle ei ole äiti</li><li class="up" style="--i:5"><b style="color:#fc0367">&lt;kummitus&gt;</b>Aivan totta, porsaanreikä löytyi! Taidanpa siis käydä rymistelemässä vähän kattiloita ja vetämässä Rollen varpaista</li></ul></div>
@@ -114,7 +114,7 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#ff8fc7" data-s="10" aria-label="20/38">
       <div class="v-art"><span class="fig" style="--s:40">8</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;mustikkasoppa&gt;</b>jessus sentään</li><li class="up" style="--i:3"><b>-!-</b>pulisija22 was kicked from #pulina by rolle [Painu sinäkin vittuun]</li><li class="up" style="--i:4"><b>&lt;mustikkasoppa&gt;</b>!rj</li><li class="up" style="--i:5"><b style="color:#fc0367">&lt;kummitus&gt;</b>eilen soittivat</li><li class="up" style="--i:6"><b>&lt;mustikkasoppa&gt;</b>oisko Smallville ja päivällinen :3</li></ul></div>
-      <h2 class="up">Häiriköt potkittiin ulos 8 minuutissa</h2><p class="t up" style="--i:2">He vyöryivät kanavalle <b>3.5</b>. klo <b>16.16</b>, ja kickejä tarvittiin <b>8</b>. Minuutti viimeisen jälkeen elämä jatkui.</p>
+      <h2 class="up">Häiriköt potkittiin ulos 8 minuutissa</h2><p class="t up" style="--i:2">Ensimmäinen lensi <b>3.5.</b> klo <b>16.16</b> ja kahdeksas klo <b>16.24</b>.</p>
     </section>
     <section class="v-slide" data-c="#ffc857" data-s="11" aria-label="21/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;snowfake&gt;</b>sit koitin vähä eri paikkaa et oisko täällä, hei joku murisee</li><li class="up" style="--i:3"><b>&lt;snowfake&gt;</b>ni perskeles kävi kurkkuun kii ja tappo mut :D</li><li class="up" style="--i:4"><b>&lt;snowfake&gt;</b>reilu peli, olin toki tulossa ampuu sen</li><li class="up" style="--i:5"><b>&lt;snowfake&gt;</b>2-0 pantterille</li></ul><ul class="chat"><li class="up" style="--i:2"><b>&lt;snowfake&gt;</b>ei perse, jorma jäi junan alle</li><li class="up" style="--i:3"><b>&lt;Scaha&gt;</b>hyvä ettei perse</li></ul></div>
@@ -122,11 +122,11 @@ namespace Air_Light;
     </section>
     <section class="v-slide" data-c="#a78bfa" data-s="10" aria-label="22/38">
       <div class="v-art"><span class="fig" style="--s:49">155</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;Variable_Parrot&gt;</b>Hi Guys! It's Madeleine […]! Just thought I'd leave my number here in case you're lonely ;) .</li><li class="up" style="--i:3"><b>&lt;ThatLurker&gt;</b>mutta koskaan se ei sitä numeroa jätä :-(</li></ul></div>
-      <h2 class="up">Madeleine nähtiin 155 kertaa</h2><p class="t up" style="--i:2">Roskapostibotti palasi <b>16.4.–20.11</b>. aina uudella nimimerkillä.</p>
+      <h2 class="up">Madeleine nähtiin 155 kertaa</h2><p class="t up" style="--i:2">Roskapostibotti kävi kanavalla <b>16.4.–20.11.</b> aina uudella nimimerkillä.</p>
     </section>
     <section class="v-slide" data-c="#5cc8ff" data-s="8" aria-label="23/38">
       <div class="v-art"><span class="fig" style="--s:36">1982</span><ul class="chat"><li class="up" style="--i:2"><b>&lt;Unkka&gt;</b>:)</li><li class="up" style="--i:3"><b>&lt;Unkka&gt;</b>nams</li><li class="up" style="--i:4"><b>&lt;Unkka&gt;</b>:(</li><li class="up" style="--i:5"><b>&lt;Unkka&gt;</b>kamla</li><li class="up" style="--i:6"><b>&lt;Unkka&gt;</b>huhu</li></ul></div>
-      <h2 class="up">Ovesta kuljettiin ahkerasti</h2><p class="t up" style="--i:2">Unkka tuli kanavalle <b>1982</b> kertaa. Rivejä Unkalta tuli <b>1099</b>, eli vähemmän kuin saapumisia.</p>
+      <h2 class="up">Ovesta kuljettiin ahkerasti</h2><p class="t up" style="--i:2">Unkka liittyi kanavalle <b>1982</b> kertaa mutta kirjoitti vain <b>1099</b> riviä.</p>
     </section>
     <section class="v-slide" data-c="#ff8fc7" data-s="12" aria-label="24/38">
       <div class="v-art"><ul class="chat"><li class="up" style="--i:2"><b>&lt;milla&gt;</b>löysin sopivan miehen siskon majatalosta. se oli vaa siin eteisessä ni kysyin et saanks mä tän takan edustalle makkaranpaistojakkaraksi</li><li class="up" style="--i:3"><b>&lt;Scaha&gt;</b>mies makkaranpaistojakkaraksi ja nyt pöydän alla?</li><li class="up" style="--i:4"><b>&lt;Scaha&gt;</b>onko helppohoitoinen?</li><li class="up" style="--i:5"><b>&lt;Wotac&gt;</b>ainakin tosi matala</li></ul><ul class="chat"><li class="up" style="--i:2"><b>&lt;Setsu&gt;</b>ratikassa oli nainen jonka naama oli ihan veressä</li><li class="up" style="--i:3"><b>&lt;la_mettrie&gt;</b>ehkä se oli tullut hammaslääkäristä</li></ul></div>

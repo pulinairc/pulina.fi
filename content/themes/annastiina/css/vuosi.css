@@ -25,7 +25,7 @@ html, body { height: 100%; margin: 0; background: #060d21; }
 .v-prog { --g: 3px; position: absolute; z-index: 3; top: max(18px, calc(env(safe-area-inset-top, 0px) + 10px)); left: 20px; right: 20px; height: 14px; display: flex; gap: var(--g); }
 .v-prog i { flex: 1; position: relative; }
 .v-prog i::before, .v-prog i::after { content: ""; position: absolute; top: 5.5px; height: 3px; }
-.v-prog i::before { right: 0; left: calc(var(--p, 0) * 100%); background: radial-gradient(circle, rgba(255, 255, 255, .5) 1.3px, transparent 1.7px) right center / 5px 3px repeat-x; }
+.v-prog i::before { right: 0; left: calc(var(--p, 0) * 100%); background: radial-gradient(circle, rgba(255, 255, 255, .5) 1.3px, transparent 1.7px) right center / 5px 3px space no-repeat; }
 .v-prog i::after { left: 0; width: calc(var(--p, 0) * 100%); border-radius: 2px; background: var(--c); }
 .v-pac { position: absolute; top: 0; left: -7px; width: 14px; height: 14px; rotate: -90deg; }
 .v-pac b { position: absolute; top: 0; width: calc(50% + .5px); height: 100%; background: var(--c); }
@@ -61,7 +61,7 @@ html, body { height: 100%; margin: 0; background: #060d21; }
 .v-slide h1 { font-size: calc(12.4 * var(--u)); background: linear-gradient(90deg, #20ffa7, #8fd9ff); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .08em; }
 
 /* Figures are cut into the same bars as the logo */
-.fig { position: relative; display: block; font-family: var(--mono); font-weight: 800; font-size: calc(var(--s) * var(--u)); line-height: .84; letter-spacing: -.02em; white-space: pre; color: transparent; text-shadow: 0 0 .22em color-mix(in srgb, var(--c) 42%, transparent); }
+.fig { position: relative; display: block; font-family: var(--mono); font-weight: 800; font-size: calc(var(--s) * var(--u)); line-height: .84; letter-spacing: -.02em; word-spacing: -.35em; white-space: pre; color: transparent; text-shadow: 0 0 .22em color-mix(in srgb, var(--c) 42%, transparent); }
 .fig::before { content: attr(data-t); position: absolute; inset: 0 -.1em -.25em 0; text-shadow: none; background: repeating-linear-gradient(var(--c) 0 calc(var(--bar) * .0715em), transparent calc(var(--bar) * .0715em) .0955em); -webkit-background-clip: text; background-clip: text; }
 .on .fig { animation: v-blinds .8s cubic-bezier(.2, .7, .2, 1) both; }
 @keyframes v-blinds { from { --bar: 0; text-shadow: 0 0 0 transparent; } }
