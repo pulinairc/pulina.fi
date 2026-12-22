@@ -3,12 +3,13 @@
 .notice[hidden] { display: none; }
 .notice a { animation: none !important; transition: none; flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 44px; color: inherit !important; text-decoration: none; }
 .notice b { font-weight: 800; }
-.notice .go { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
-.notice a:hover .go { text-decoration-thickness: 3px; }
+.notice .go { white-space: nowrap; }
+.notice .go svg { width: 16px; height: 12px; margin-left: 8px; vertical-align: -1px; transition: translate .2s ease; }
+.notice a:hover .go svg { translate: 3px 0; }
 .notice .ring { flex: none; width: 24px; height: 24px; }
 .notice button { position: absolute; right: 0; top: 0; width: 44px; height: 40px; display: grid; place-items: center; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
 .notice button svg { width: .73em; height: .73em; translate: 0 .5px; }
 .notice :focus-visible { outline: 2px solid #060d21; outline-offset: -4px; }
 @media (max-width: 619px) { .notice a { justify-content: start; padding-left: 16px; } .notice .wide { display: none; } }
-@media (max-width: 359px) { .notice .ring { display: none; } }
+@media (max-width: 359px) { .notice .ring { display: none; } .notice a { padding-left: 12px; } .notice .go svg { margin-left: 4px; } }
 .notice:not([hidden]) ~ .nav-toggle { top: calc(3rem + 40px); }
